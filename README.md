@@ -1,6 +1,6 @@
 # StarkConfiguration
 
-Swift utilities for reading JSON with comments and trailing commas, and watching configuration files for changes.
+Swift library for JSONC config parsing and file watching on macOS.
 
 ## Requirements
 
