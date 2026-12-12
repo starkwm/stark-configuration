@@ -2,13 +2,26 @@
 
 Swift utilities for reading JSON with comments and trailing commas, and watching configuration files for changes.
 
-Requires Swift 6.4 or later and macOS 26 or later.
+## Requirements
 
-See the [documentation](docs/index.md) for the API reference and examples.
+- macOS 26 or later
+- Swift 6.4 or later
+
+## Installation
+
+Add `stark-configuration` to your `Package.swift` dependencies and link `StarkConfiguration` to your target:
+
+```swift
+dependencies: [
+  .package(url: "https://github.com/starkwm/stark-configuration.git", from: "0.0.3")
+]
+```
+
+```swift
+.product(name: "StarkConfiguration", package: "stark-configuration")
+```
 
 ## Usage
-
-Add `https://github.com/starkwm/stark-configuration.git` as a Swift package dependency and link the `StarkConfiguration` product to your target.
 
 ### Read a configuration file
 
@@ -43,3 +56,25 @@ watcher.start()
 ```
 
 The watcher handles file replacement and creation. Changes in the parent directory can also trigger the callback. Call `watcher.stop()` before discarding it.
+
+## Documentation
+
+Browse the [documentation index](docs/index.md):
+
+- [Getting started](docs/getting-started.md): requirements and installation.
+- [Read JSONC](docs/api/jsonc.md): comments, trailing commas, and duplicate keys.
+- [Handle JSONC errors](docs/api/jsonc-error.md): syntax diagnostics and error descriptions.
+- [Watch configuration files](docs/api/configuration-watcher.md): file changes, reload callbacks, and watcher lifecycle.
+
+## Development
+
+```sh
+make lint
+make test
+```
+
+Run `make format` to format source files.
+
+## License
+
+BSD 3-Clause. See [LICENSE](LICENSE).
