@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="docs/stark-configuration-banner.png" alt="stark-configuration" width="600">
+</p>
+
 # StarkConfiguration
 
 Swift library for JSONC config parsing and file watching on macOS.
